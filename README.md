@@ -1,6 +1,6 @@
 # Hi, I'm Kingsley 
 
-I'm a data professional with strong interests in analytics, business intelligence, statistical modeling and research-driven insights.
+I'm a data professional with strong interests in analytics, business intelligence, statistical modeling and data-driven solutions.
 
 ### What I work with
 - Python, R, Excel, BI tools (Power BI)

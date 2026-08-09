@@ -1,9 +1,9 @@
 # Hi, I'm Kingsley 
 
-I'm a data scientist with strong interests in analytics, statistical modeling and research-driven insights.
+I'm a data professional with strong interests in analytics, business intelligence, statistical modeling and research-driven insights.
 
 ### What I work with
-- Python, R, Excel
+- Python, R, Excel, BI tools (Power BI)
 - Statistical modeling and inference
 - Data visualization and reporting
 - Research, applied analytics and Predictive modeling
